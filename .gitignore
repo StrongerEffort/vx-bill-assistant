@@ -1,0 +1,10 @@
+node_modules
+dist
+*.tsbuildinfo
+.DS_Store
+
+# 个人账单数据，不提交（隐私）
+vx-账单.xlsx
+
+# 内部任务说明文件，不提交
+question.txt
